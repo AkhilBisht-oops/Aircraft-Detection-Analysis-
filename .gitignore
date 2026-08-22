@@ -1,0 +1,12 @@
+frontend/node_modules/
+node_modules/
+
+venv/
+.venv/
+env/
+
+__pycache__/
+*.py[cod]
+.env
+
+backend/models/sam/sam_vit_h_4b8939.pth
